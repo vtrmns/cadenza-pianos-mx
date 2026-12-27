@@ -1,0 +1,29 @@
+# Material original en crudo (no lo carga el sitio)
+FOTOS PIANO SERVICE/
+
+# Dependencias npm (el sitio ya incluye los bundles necesarios en web/vendor/)
+node_modules/
+web/node_modules/
+web/package.json
+web/package-lock.json
+
+# Documentacion interna, brandbook y laboratorio de logotipos (solo se publica el sitio)
+brandbook/
+docs/
+assets/mockups/
+assets/logo-concepts/concepto-a-*
+assets/logo-concepts/concepto-b-*
+assets/logo-concepts/concepto-d-*
+assets/logo-concepts/concepto-e-*
+assets/logo-concepts/concepto-f-*
+assets/photography/edited/*.jpg
+assets/photography/edited/gallery-manifest.json
+tokens/design-tokens.json
+tokens/motion-tokens.json
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

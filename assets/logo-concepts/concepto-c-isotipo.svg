@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Isotipo Concepto C Arpa 440">
+  <g fill="none">
+    <path d="M52 13 C43 8, 29 8, 19 15 C9 22, 8 38, 16 49 C24 59, 41 60, 53 53" stroke="#08080A" stroke-width="3" stroke-linecap="square"/>
+    <line x1="19" y1="51" x2="50" y2="20" stroke="#08080A" stroke-width="1.4"/>
+    <line x1="26" y1="55" x2="54" y2="27" stroke="#7D5E26" stroke-width="1.8"/>
+    <line x1="34" y1="56" x2="56" y2="34" stroke="#08080A" stroke-width="1.4"/>
+  </g>
+</svg>

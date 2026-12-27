@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Cadenza Pianos MX — Design & Motion Tokens (v1.0.0)
+   Direccion: Vanguardismo Editorial Monocromatico + Micro-Acento Bronce (<5%)
+   Estandar de accesibilidad: WCAG 2.2 AA/AAA
+   ========================================================================== */
+
+:root {
+  /* Superficies base */
+  --cz-ebony: #08080A;
+  --cz-graphite: #141417;
+  --cz-charcoal: #1E1E22;
+  --cz-ivory: #F5F3EE;
+  --cz-ivory-deep: #EAE6DD;
+  --cz-white: #FFFFFF;
+
+  /* Micro-acento Bronce de Arpa (<5% area visual) */
+  --cz-brass-light: #C9A96E;
+  --cz-brass-dark: #7D5E26;
+
+  /* Tintas sobre claro */
+  --cz-ink-primary: #08080A;
+  --cz-ink-secondary: #3E3D3A;
+  --cz-ink-muted: #63615C;
+
+  /* Tintas sobre oscuro */
+  --cz-inv-primary: #FFFFFF;
+  --cz-inv-secondary: #E4E2DC;
+  --cz-inv-muted: #A4A29C;
+
+  /* Lineas estructurales e interactivas */
+  --cz-line-light: #D8D5CE;
+  --cz-line-light-ui: #7C7A74;
+  --cz-line-dark: #2B2B30;
+  --cz-line-dark-ui: #6F6D68;
+
+  /* Familias tipograficas */
+  --cz-font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --cz-font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", Arial, sans-serif;
+  --cz-font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+
+  /* Escala fluida */
+  --cz-text-hero: clamp(2.85rem, 6.2vw, 5.5rem);
+  --cz-text-movement: clamp(2.1rem, 4vw, 3.6rem);
+  --cz-text-sub: clamp(1.5rem, 2.2vw, 2rem);
+  --cz-text-body-lg: 1.0625rem;
+  --cz-text-body: 0.9375rem;
+  --cz-text-ui: 0.8125rem;
+  --cz-text-mono: 0.75rem;
+
+  /* Espaciado (base 8px) */
+  --cz-space-1: 4px;
+  --cz-space-2: 8px;
+  --cz-space-3: 12px;
+  --cz-space-4: 16px;
+  --cz-space-6: 24px;
+  --cz-space-8: 32px;
+  --cz-space-12: 48px;
+  --cz-space-16: 64px;
+  --cz-space-24: 96px;
+  --cz-space-32: 128px;
+
+  /* Geometria arquitectonica */
+  --cz-radius-none: 0px;
+  --cz-radius-subtle: 2px;
+  --cz-container: 1360px;
+  --cz-measure: 65ch;
+
+  /* Curvas y tiempos (Mecanica del Escape y Resonancia) */
+  --cz-ease-escape: cubic-bezier(0.16, 1, 0.3, 1);
+  --cz-ease-resonance: cubic-bezier(0.22, 1, 0.36, 1);
+  --cz-ease-invert: cubic-bezier(0.45, 0, 0.55, 1);
+  --cz-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  --cz-dur-micro: 220ms;
+  --cz-dur-ui: 340ms;
+  --cz-dur-drawer-in: 520ms;
+  --cz-dur-drawer-out: 320ms;
+  --cz-dur-theme: 650ms;
+  --cz-dur-reveal: 850ms;
+
+  /* Z-index */
+  --cz-z-base: 1;
+  --cz-z-canvas: 10;
+  --cz-z-nav: 900;
+  --cz-z-backdrop: 1100;
+  --cz-z-drawer: 1200;
+  --cz-z-modal: 1300;
+
+  /* Tema semantico por defecto (Modo Marfil / Editorial Claro) */
+  --bg-page: var(--cz-ivory);
+  --bg-elevated: var(--cz-white);
+  --bg-subtle: var(--cz-ivory-deep);
+  --text-primary: var(--cz-ink-primary);
+  --text-secondary: var(--cz-ink-secondary);
+  --text-muted: var(--cz-ink-muted);
+  --border-subtle: var(--cz-line-light);
+  --border-ui: var(--cz-line-light-ui);
+  --border-strong: var(--cz-ink-primary);
+  --accent-brass: var(--cz-brass-dark);
+  --cta-bg: var(--cz-ebony);
+  --cta-fg: var(--cz-white);
+  --cta-bg-hover: var(--cz-charcoal);
+}
+
+/* Tema semantico Oscuro (Modo Ebano / Sala de Concierto y Taller) */
+[data-theme="ebony"] {
+  --bg-page: var(--cz-ebony);
+  --bg-elevated: var(--cz-graphite);
+  --bg-subtle: var(--cz-charcoal);
+  --text-primary: var(--cz-inv-primary);
+  --text-secondary: var(--cz-inv-secondary);
+  --text-muted: var(--cz-inv-muted);
+  --border-subtle: var(--cz-line-dark);
+  --border-ui: var(--cz-line-dark-ui);
+  --border-strong: var(--cz-inv-primary);
+  --accent-brass: var(--cz-brass-light);
+  --cta-bg: var(--cz-white);
+  --cta-fg: var(--cz-ebony);
+  --cta-bg-hover: var(--cz-ivory-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --cz-dur-micro: 0ms;
+    --cz-dur-ui: 0ms;
+    --cz-dur-drawer-in: 0ms;
+    --cz-dur-drawer-out: 0ms;
+    --cz-dur-theme: 0ms;
+    --cz-dur-reveal: 0ms;
+  }
+}

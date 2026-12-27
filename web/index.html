@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadenza Pianos MX — Afinacion, Ingenieria y Clases de Piano</title>
+  <meta name="description" content="Servicios tecnicos especializados de afinacion, regulacion, reparacion, inspeccion pre-compra y clases de piano profesionales en CDMX y en linea. Respaldo FaM UNAM, ESM INBAL y Yamaha de Mexico.">
+  <link rel="icon" type="image/svg+xml" href="../assets/logo-concepts/concepto-c-isotipo.svg">
+  <link rel="preload" as="image" href="assets/frames/sv01/frame_0001.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../tokens/cadenza-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#filosofia">Saltar al contenido principal</a>
+
+  <!-- Architectural Opening Veil (Concepto C stroke draw while SV-01 frame 01 decodes) -->
+  <div id="opening-veil" class="opening-veil" aria-hidden="true">
+    <svg class="veil-mark" viewBox="0 0 64 64" width="68" height="68" fill="none">
+      <path class="veil-stroke veil-curve" d="M52 13 C43 8, 29 8, 19 15 C9 22, 8 38, 16 49 C24 59, 41 60, 53 53" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"/>
+      <line class="veil-stroke veil-str1" x1="19" y1="51" x2="50" y2="20" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line class="veil-stroke veil-str2" x1="26" y1="55" x2="54" y2="27" stroke="#C9A96E" stroke-width="1.6"/>
+      <line class="veil-stroke veil-str3" x1="34" y1="56" x2="56" y2="34" stroke="#FFFFFF" stroke-width="1.2"/>
+    </svg>
+    <span class="veil-caption">CADENZA PIANOS MX · A = 440 HZ</span>
+  </div>
+
+  <!-- Adaptive Fixed Header (Provisional Concept C — Arpa 440) -->
+  <header id="site-header" class="site-header" aria-label="Navegacion principal">
+    <a href="#obertura" class="header-logo" aria-label="Cadenza Pianos MX inicio">
+      <img src="../assets/logo-concepts/concepto-c-light.svg" alt="Cadenza Pianos MX" class="logo-for-ebony" width="178" height="40">
+      <img src="../assets/logo-concepts/concepto-c-dark.svg" alt="Cadenza Pianos MX" class="logo-for-ivory" width="178" height="40">
+    </a>
+
+    <nav class="header-nav" aria-label="Movimientos del sitio">
+      <a href="#filosofia">Filosofia</a>
+      <a href="#servicios">Servicios tecnicos</a>
+      <a href="#clases">Clases de piano</a>
+      <a href="#horacio">Horacio Moreno</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn btn-light header-cta" data-open-contact="general">Agendar servicio o clase</button>
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-panel">Menu</button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav-panel" class="mobile-nav-panel" hidden aria-label="Menu movil">
+    <a href="#filosofia" data-mobile-link>Filosofia</a>
+    <a href="#servicios" data-mobile-link>Servicios tecnicos</a>
+    <a href="#clases" data-mobile-link>Clases de piano</a>
+    <a href="#horacio" data-mobile-link>Horacio Moreno</a>
+    <a href="#faq" data-mobile-link>Preguntas frecuentes</a>
+    <button type="button" class="btn btn-light" data-open-contact="general" style="margin-top:12px;">Agendar servicio o clase</button>
+  </nav>
+
+  <!-- Right-Side Octave 2:3 Navigation Rail -->
+  <aside id="octave-rail" class="octave-rail" aria-label="Progreso por movimientos">
+    <button type="button" class="is-active" data-scroll-target="#obertura" aria-label="Ir a Obertura">
+      <span class="rail-label">Obertura</span>
+      <span class="rail-bar"></span>
+    </button>
+    <button type="button" class="gap-after" data-scroll-target="#filosofia" aria-label="Ir a Filosofia">
+      <span class="rail-label">Conviccion</span>
+      <span class="rail-bar"></span>
+    </button>
+    <button type="button" data-scroll-target="#servicios" aria-label="Ir a Servicios Tecnicos">
+      <span class="rail-label">Ingenieria</span>
+      <span class="rail-bar"></span>
+    </button>
+    <button type="button" data-scroll-target="#clases" aria-label="Ir a Clases de Piano">
+      <span class="rail-label">El Aula</span>
+      <span class="rail-bar"></span>
+    </button>
+    <button type="button" data-scroll-target="#horacio" aria-label="Ir a Horacio Moreno">
+      <span class="rail-label">Horacio</span>
+      <span class="rail-bar"></span>
+    </button>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         MOVIMIENTO 00 — OBERTURA (Scroll-Video 3D SV-01)
+         ==================================================================== -->
+    <section id="obertura" class="hero-pin-stage" data-nav-theme="ebony" data-act="0">
+      <canvas id="sv01-canvas" class="sequence-canvas" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Poetic climax caption revealed while scrolling through the 3D arpeggio -->
+      <div id="hero-climax-note" class="hero-climax-note" aria-hidden="true">
+        <span class="climax-tag">MECANICA DE DOBLE ESCAPE</span>
+        <p class="climax-phrase">Cada martinete. Cada armonico. A = 440 Hz.</p>
+      </div>
+
+      <div id="hero-content" class="hero-content">
+        <div class="hero-grid">
+          <h1 class="hero-title">Cuidamos la mecanica de tu piano. Impulsamos tu interpretacion.</h1>
+
+          <div class="hero-aside">
+            <p class="hero-desc">
+              Servicios tecnicos especializados de afinacion, regulacion y reparacion, venta de refacciones e instruccion pianistica profesional respaldados por la Facultad de Musica de la UNAM, la Escuela Superior de Musica (INBAL) y Yamaha de Mexico.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-light" data-open-contact="general">Agendar servicio o clase</button>
+              <a href="#servicios" class="btn btn-outline-light">Explorar servicios</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-footer-bar">
+          <div class="hero-specialties" aria-label="Especialidades">
+            <span>AFINACION</span>
+            <span>REGULACION</span>
+            <span>REPARACION</span>
+            <span>CLASES DE PIANO</span>
+            <span>INSPECCIONES</span>
+            <span>REFACCIONES</span>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">
+            <span>DESLIZA</span>
+            <div class="scroll-progress-track">
+              <div id="sv01-progress-fill" class="scroll-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MOVIMIENTO 01 — LA CONVICCION (Superficie Ebano · Reticula 5/7)
+         ==================================================================== -->
+    <section id="filosofia" class="act-section surface-ebony" data-nav-theme="ebony" data-act="1">
+      <div class="act-inner split-57">
+        <div>
+          <h2 class="act-heading reveal-up">El rigor tecnico y la musica primero.</h2>
+
+          <div class="manifesto-tabs" role="tablist" aria-label="Cadenza, Mision y Vision">
+            <button type="button" class="manifesto-tab is-active" role="tab" aria-selected="true" data-tab-key="cadenza">Cadenza Pianos MX</button>
+            <button type="button" class="manifesto-tab" role="tab" aria-selected="false" data-tab-key="mision">Mision</button>
+            <button type="button" class="manifesto-tab" role="tab" aria-selected="false" data-tab-key="vision">Vision</button>
+          </div>
+
+          <p id="manifesto-copy" class="manifesto-copy" role="tabpanel">
+            En Cadenza Pianos MX unimos la ingenieria del instrumento con el arte de interpretarlo. Nuestro compromiso es ofrecer soluciones integrales para el piano: desde afinacion de precision, regulacion y venta de refacciones, hasta formacion pianistica personalizada en un entorno profesional y de confianza, respaldados por formacion academica superior y anos de experiencia en taller, concierto y aula.
+          </p>
+
+          <ul class="pillars-inline">
+            <li>Formacion en la Facultad de Musica (UNAM) y Escuela Superior de Musica (INBAL)</li>
+            <li>Especializacion tecnica certificada y herramientas de precision</li>
+            <li>Atencion personalizada en estudio, a domicilio y en linea</li>
+          </ul>
+        </div>
+
+        <div class="conviccion-media">
+          <figure class="photo-frame parallax-photo">
+            <img src="../assets/photography/edited/ph-02-estudio-dos-pianos.webp" alt="Estudio privado de Cadenza Pianos MX equipado con piano vertical acustico Yamaha JU109 y digital Yamaha P-225" width="1800" height="1350" loading="lazy">
+            <figcaption>Estudio privado en Agricola Pantitlan · Yamaha JU109 acustico y Yamaha P-225</figcaption>
+          </figure>
+          <figure class="photo-frame parallax-photo">
+            <img src="../assets/photography/edited/ph-05b-maquinaria-contraluz.webp" alt="Maquinaria interna y martinetes de fieltro en taller de regulacion" width="1800" height="1350" style="aspect-ratio:16/9;" loading="lazy">
+            <figcaption>Precision mecanica en taller · Regulacion de martinetes y escapes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MOVIMIENTO 02 — SV-02 (Sobrevuelo 3D 440 Hz) + SERVICIOS TECNICOS
+         ==================================================================== -->
+    <section id="ingenieria-stage" class="sv02-pin-stage" data-nav-theme="ebony" data-act="2" aria-label="Animacion 3D de afinacion a 440 Hz">
+      <canvas id="sv02-canvas" class="sequence-canvas" aria-hidden="true"></canvas>
+      <div class="sv02-scrim" aria-hidden="true"></div>
+
+      <div class="sv02-hud">
+        <div class="freq-readout">
+          <span id="freq-value" class="freq-value">A = 437.4 HZ</span>
+          <span id="freq-cents" class="freq-cents">-10.2 CT</span>
+          <span id="freq-status" class="freq-status">Analizando tension de clavijero</span>
+          <button type="button" id="audio-ref-toggle" class="audio-ref-btn" aria-pressed="false" aria-label="Activar referencia acustica sintetizada a 440 Hz">
+            <span class="audio-dot" aria-hidden="true"></span>
+            <span id="audio-ref-label">Referencia 440 Hz: Silencio</span>
+          </button>
+        </div>
+
+        <svg class="wave-svg" viewBox="0 0 720 76" aria-hidden="true">
+          <line x1="0" y1="38" x2="720" y2="38" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+          <path id="tuning-wave-harmonic" d="M0 38 L720 38" fill="none" stroke="rgba(245,243,238,0.34)" stroke-width="1.1"/>
+          <path id="tuning-wave-path" d="M0 38 L720 38" fill="none" stroke="#C9A96E" stroke-width="1.8"/>
+        </svg>
+
+        <p class="sv02-statement">
+          Mas de diez mil piezas ajustadas al milimetro para que cada tecla obedezca con exactitud.
+        </p>
+      </div>
+    </section>
+
+    <section id="servicios" class="act-section surface-graphite" data-nav-theme="ebony" data-act="2">
+      <div class="act-inner">
+        <h2 class="act-heading reveal-up">Servicios tecnicos especializados.</h2>
+        <p class="act-lead">
+          Mantenimiento preventivo, restauracion mecanica y diagnostico profesional para pianos acusticos y digitales en CDMX y Area Metropolitana. Respaldo tecnico de la Escuela Superior de Musica (INBAL) y Yamaha de Mexico.
+        </p>
+
+        <div class="services-index" role="list">
+          <button type="button" class="service-item-btn" data-service-id="01">
+            <span class="srv-index-num">01</span>
+            <span class="srv-index-title">Afinacion de Precision</span>
+            <span class="srv-index-sub">Estabilidad tonal y pureza armonica a 440 Hz.</span>
+            <span class="srv-index-open">Ver alcance</span>
+          </button>
+
+          <button type="button" class="service-item-btn" data-service-id="02">
+            <span class="srv-index-num">02</span>
+            <span class="srv-index-title">Regulacion y Reparacion</span>
+            <span class="srv-index-sub">Recupera la respuesta, velocidad y control tactil de tu piano.</span>
+            <span class="srv-index-open">Ver alcance</span>
+          </button>
+
+          <button type="button" class="service-item-btn" data-service-id="03">
+            <span class="srv-index-num">03</span>
+            <span class="srv-index-title">Inspeccion Pre-Compra</span>
+            <span class="srv-index-sub">Compra un piano usado con total certeza tecnica y financiera.</span>
+            <span class="srv-index-open">Ver alcance</span>
+          </button>
+
+          <button type="button" class="service-item-btn" data-service-id="04">
+            <span class="srv-index-num">04</span>
+            <span class="srv-index-title">Refacciones y Cuidado</span>
+            <span class="srv-index-sub">Componentes originales, Dampp-Chaser e insumos profesionales.</span>
+            <span class="srv-index-open">Ver alcance</span>
+          </button>
+
+          <button type="button" class="service-item-btn" data-service-id="05">
+            <span class="srv-index-num">05</span>
+            <span class="srv-index-title">Mantenimiento de Pianos Digitales</span>
+            <span class="srv-index-sub">Sensibilidad tactil, limpieza interna y respuesta original de tu teclado.</span>
+            <span class="srv-index-open">Ver alcance</span>
+          </button>
+        </div>
+
+        <div class="institutional-band">
+          <p>
+            ¿Representas una escuela, auditorio o institucion cultural? Contamos con planes de mantenimiento preventivo anual y facturacion.
+          </p>
+          <button type="button" class="btn btn-outline-light" data-open-contact="institucional">Solicitar plan institucional</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SV-03 — TRANSICION ARMONICA 2:3 (Ebano -> Marfil)
+         ==================================================================== -->
+    <div id="curtain-23" class="curtain-23" aria-hidden="true">
+      <div class="curtain-col"></div>
+      <div class="curtain-col"></div>
+      <div class="curtain-col is-gap"></div>
+      <div class="curtain-col"></div>
+      <div class="curtain-col is-brass-edge"></div>
+      <div class="curtain-col"></div>
+    </div>
+
+    <!-- ====================================================================
+         MOVIMIENTO 03 — EL AULA (Clases de Piano · Superficie Marfil)
+         ==================================================================== -->
+    <section id="clases" class="act-section surface-ivory" data-nav-theme="ivory" data-act="3">
+      <div class="act-inner">
+        <h2 class="act-heading reveal-up">Clases de piano.</h2>
+        <p class="act-lead">
+          Elige la modalidad que mejor se adapte a tu rutina. Programas estructurados e individuales para ninos, jovenes y adultos, desde iniciacion hasta preparacion profesional.
+        </p>
+
+        <div class="modalities-stack">
+          <!-- Modalidad 1: Estudio -->
+          <article class="modality-row">
+            <div class="modality-main">
+              <span class="modality-type">MODALIDAD EN ESTUDIO</span>
+              <h3>Clases en Estudio (CDMX)</h3>
+              <p class="modality-motto">"Aprende en un entorno acustico equipado con dos pianos."</p>
+              <p class="modality-desc">
+                Sesiones individuales en estudio privado en Agricola Pantitlan, equipado con piano vertical acustico <strong>Yamaha JU109</strong> y piano digital <strong>Yamaha P-225</strong> para demostracion simultanea. Un espacio libre de distracciones disenado para desarrollar tecnica solida, lectura a primera vista e interpretacion desde la primera clase.
+              </p>
+              <div class="tag-strip">
+                <span class="tag-chip">Iniciacion Musical</span>
+                <span class="tag-chip">Repertorio Clasico</span>
+                <span class="tag-chip">Piano Contemporaneo</span>
+                <span class="tag-chip">Solfeo y Lectura</span>
+                <span class="tag-chip">Preparacion UNAM / INBAL</span>
+              </div>
+              <ul class="modality-benefits">
+                <li>Trabajo simultaneo en dos pianos (alumno y profesor)</li>
+                <li>Plan de estudio 100% adaptado a tus metas</li>
+                <li>Tecnica saludable y formacion auditiva integral</li>
+                <li>Seguimiento continuo y material digital incluido</li>
+              </ul>
+            </div>
+
+            <div class="modality-side">
+              <img class="modality-photo" src="../assets/photography/edited/ph-02b-sesion-estudio.webp" alt="Sesion en estudio privado con Yamaha JU109 y P-225" width="1800" height="1350" loading="lazy">
+              <div class="modality-invest">
+                <div>
+                  <div class="invest-block">
+                    <div class="invest-label">Mensualidad Estandar (4 clases al mes)</div>
+                    <div class="invest-price">$2,000 MXN</div>
+                    <div class="invest-sub">1er mes · $1,500 MXN siguientes mensualidades</div>
+                  </div>
+                  <div class="invest-block">
+                    <div class="invest-label">Por clase individual</div>
+                    <div class="invest-price">$450 MXN</div>
+                    <div class="invest-sub">Consulta disponibilidad</div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-dark" data-open-contact="clase-estudio">Reservar clase muestra gratis (30 min)</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modalidad 2: Online -->
+          <article class="modality-row">
+            <div class="modality-main">
+              <span class="modality-type">MODALIDAD ONLINE</span>
+              <h3>Clases en Linea</h3>
+              <p class="modality-motto">"Produccion multicamara y audio de alta fidelidad desde cualquier lugar."</p>
+              <p class="modality-desc">
+                Aprende desde casa en cualquier parte de Mexico o el extranjero sin perder detalle visual ni sonoro. Las sesiones cuentan con transmision multicamara (vista cenital del teclado y vista lateral de postura) y microfono de condensador para corregir digitacion, articulacion y pedalizacion en tiempo real.
+              </p>
+              <div class="tag-strip">
+                <span class="tag-chip">Iniciacion</span>
+                <span class="tag-chip">Intermedio y Avanzado</span>
+                <span class="tag-chip">Revision de Repertorio</span>
+                <span class="tag-chip">Teoria y Armonia</span>
+                <span class="tag-chip">Asesoria para Examenes</span>
+              </div>
+              <ul class="modality-benefits">
+                <li>Camara cenital sobre las teclas + toma lateral de postura</li>
+                <li>Audio profesional limpio sin cortes ni compresion</li>
+                <li>Partituras anotadas en PDF y grabacion de fragmentos</li>
+                <li>Horarios flexibles sin tiempos de traslado</li>
+              </ul>
+            </div>
+
+            <div class="modality-side">
+              <img class="modality-photo" src="../assets/photography/edited/ph-03-teclado-macro.webp" alt="Detalle de digitacion y teclado contrapesado para clases en linea" width="1350" height="1800" loading="lazy">
+              <div class="modality-invest">
+                <div>
+                  <div class="invest-block">
+                    <div class="invest-label">Mensualidad (4 sesiones de 60 min)</div>
+                    <div class="invest-price">$1,500 MXN / $75 USD</div>
+                  </div>
+                  <div class="invest-block">
+                    <div class="invest-label">Clase Individual / Asesoria</div>
+                    <div class="invest-price">$400 MXN / $20 USD</div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-dark" data-open-contact="clase-online">Agendar en linea</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modalidad 3: A Domicilio -->
+          <article class="modality-row">
+            <div class="modality-main">
+              <span class="modality-type">MODALIDAD A DOMICILIO</span>
+              <h3>Clases a Domicilio (CDMX)</h3>
+              <p class="modality-motto">"Atencion pianistica profesional directamente en tu instrumento."</p>
+              <p class="modality-desc">
+                Formacion musical hasta tu hogar en zonas seleccionadas de la Ciudad de Mexico. Ideal para familias con ninos o alumnos que prefieren estudiar en su propio piano acustico o digital sin desplazarse, aprovechando ademas el criterio tecnico sobre postura, banco y estado mecanico del instrumento.
+              </p>
+              <div class="tag-strip">
+                <span class="tag-chip">Ninos y Jovenes</span>
+                <span class="tag-chip">Adultos Principiantes</span>
+                <span class="tag-chip">Tecnica y Lectura</span>
+                <span class="tag-chip">Repertorio Personalizado</span>
+              </div>
+              <ul class="modality-benefits">
+                <li>Comodidad total sin traslados en la ciudad</li>
+                <li>Adaptacion directa a la mecanica de tu propio piano</li>
+                <li>Programa personalizado paso a paso</li>
+                <li>Cobertura en zonas seleccionadas de CDMX</li>
+              </ul>
+            </div>
+
+            <div class="modality-side">
+              <img class="modality-photo" src="../assets/photography/edited/ph-07b-piano-cola-concierto.webp" alt="Piano acustico en domicilio particular" width="1350" height="1800" loading="lazy">
+              <div class="modality-invest">
+                <div>
+                  <div class="invest-block">
+                    <div class="invest-label">Mensualidad (4 clases al mes)</div>
+                    <div class="invest-price">Cotizacion por zona</div>
+                    <div class="invest-sub">Segun alcaldia y horario</div>
+                  </div>
+                  <div class="invest-block">
+                    <div class="invest-label">Zonas de cobertura</div>
+                    <div class="invest-sub" style="font-size:0.875rem;color:var(--cz-ink-primary);margin-top:4px;">Polanco, Santa Fe, Lomas, Iztacalco y alrededores</div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-dark" data-open-contact="clase-domicilio">Consultar cobertura</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MOVIMIENTO 04 — EL INTERPRETE Y EL TECNICO (Horacio Moreno · Ebano)
+         ==================================================================== -->
+    <section id="horacio" class="act-section surface-ebony" data-nav-theme="ebony" data-act="4">
+      <div class="act-inner">
+        <div class="split-57">
+          <figure class="photo-frame">
+            <img src="../assets/photography/edited/ph-06b-cabezales-llave.webp" alt="Herramientas de precision Watanabe para afinacion de pianos — espacio reservado para retrato editorial PH-01 de Horacio Moreno" width="1350" height="1800" style="aspect-ratio:4/5;" loading="lazy">
+            <figcaption>Instrumental de precision · Espacio reservado para retrato editorial PH-01 de Horacio Moreno</figcaption>
+          </figure>
+
+          <div class="founder-bio">
+            <h2 class="act-heading reveal-up">El equilibrio entre la interpretacion y la ingenieria.</h2>
+            <p>
+              Soy <strong>Horacio Alejandro Moreno Rangel</strong>, pianista, docente con 15 anos de trayectoria y tecnico especialista en pianos, fundador de <strong>Cadenza Pianos MX</strong>.
+            </p>
+            <p>
+              Mi enfoque nace de una conviccion clara: para cuidar, afinar o regular un piano al mas alto nivel es indispensable comprenderlo desde el escenario como interprete, y para ensenarlo con rigor es fundamental conocer como responde su mecanica desde adentro.
+            </p>
+            <p>
+              Cuento con formacion profesional en la Licenciatura en Musica — Piano por la Facultad de Musica de la UNAM, estudios tecnicos en el Taller de Tecnico en Afinacion y Reparacion de Pianos de la Escuela Superior de Musica (INBAL) y tres anos de capacitacion especializada con Yamaha de Mexico.
+            </p>
+            <p>
+              A lo largo de 15 anos en la docencia pianistica he guiado a alumnos de todas las edades y niveles —desde sus primeras notas hasta su preparacion para examenes de ingreso universitario— combinando esta labor con el mantenimiento tecnico, diagnostico pre-compra y restauracion de pianos verticales, de cola y digitales en la Ciudad de Mexico.
+            </p>
+          </div>
+        </div>
+
+        <div class="founder-pillars">
+          <div>
+            <div class="founder-stat">15</div>
+            <strong>Anos en la docencia</strong>
+            <p class="founder-pillar-desc">Formacion pianistica personalizada desde iniciacion hasta nivel propedeutico.</p>
+          </div>
+          <div>
+            <div class="founder-stat">UNAM · INBAL</div>
+            <strong>Formacion academica</strong>
+            <p class="founder-pillar-desc">Facultad de Musica (UNAM) y Escuela Superior de Musica (INBAL).</p>
+          </div>
+          <div>
+            <div class="founder-stat">5+</div>
+            <strong>Especializacion tecnica</strong>
+            <p class="founder-pillar-desc">Mas de 5 anos en servicio tecnico y capacitacion especializada con Yamaha de Mexico.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MOVIMIENTO 05 — PREGUNTAS FRECUENTES (Marfil) & CODA (Ebano)
+         ==================================================================== -->
+    <section id="faq" class="act-section surface-ivory" data-nav-theme="ivory" data-act="4">
+      <div class="act-inner">
+        <h2 class="act-heading reveal-up">Preguntas frecuentes.</h2>
+
+        <div class="faq-accordion">
+          <div class="faq-row is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>¿Cada cuanto tiempo debo afinar mi piano acustico?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body-wrap">
+              <div class="faq-body-inner">
+                <p>Lo recomendable es al menos una vez al ano para mantener la estabilidad estructural en A = 440 Hz, o dos veces al ano si el instrumento esta en estudio intensivo o en zonas con cambios bruscos de humedad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Que necesito para tomar clases de piano en linea?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body-wrap">
+              <div class="faq-body-inner">
+                <p>Un piano o teclado de 88 teclas contrapesadas (o al menos 61 teclas sensibles al tacto para iniciar), conexion estable a internet y un celular, tableta o computadora colocada de lado para ver tu postura.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Cual es la cobertura del servicio tecnico y clases a domicilio?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body-wrap">
+              <div class="faq-body-inner">
+                <p>Atendemos en toda la Ciudad de Mexico y Area Metropolitana (con traslado incluido o ajuste segun zona), ademas de servicios foraneos programados para instituciones y particulares.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Emiten factura por servicios tecnicos o refacciones?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body-wrap">
+              <div class="faq-body-inner">
+                <p>Si, contamos con facturacion disponible para instituciones educativas, salas de concierto, empresas y clientes particulares.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contacto" class="coda-section" data-nav-theme="ebony" data-act="4">
+      <div class="act-inner">
+        <h2 class="coda-title">¿Listo para cuidar tu piano o comenzar tus clases?</h2>
+        <p class="act-lead" style="margin-bottom:32px;">
+          Escribenos directamente para agendar una visita tecnica, reservar tu clase muestra o cotizar refacciones.
+        </p>
+        <button type="button" class="btn btn-light" data-open-contact="general">Enviar mensaje por WhatsApp</button>
+
+        <div class="coda-meta-grid">
+          <div>
+            <img src="../assets/logo-concepts/concepto-c-light.svg" alt="Cadenza Pianos MX" width="180" height="40">
+          </div>
+          <div>
+            <span class="coda-meta-label">Sitio web</span>
+            <span>cadenzapianos.mx</span>
+          </div>
+          <div>
+            <span class="coda-meta-label">Redes sociales</span>
+            <span>@cadenzapianosmx (Instagram / Facebook)</span>
+          </div>
+          <div>
+            <span class="coda-meta-label">Ubicacion</span>
+            <span>Estudio privado en Agricola Pantitlan, Iztacalco, CDMX (Atencion con previa cita).</span>
+          </div>
+        </div>
+
+        <div class="coda-bottom">
+          <span>Cadenza Pianos MX · Horacio Alejandro Moreno Rangel</span>
+          <span>cadenzapianos.mx</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Shared Backdrop -->
+  <div id="overlay-backdrop" class="overlay-backdrop" hidden></div>
+
+  <!-- Slide-Over Service Drawer -->
+  <aside id="service-drawer" class="editorial-drawer" aria-hidden="true" aria-labelledby="drawer-title" role="dialog">
+    <div class="drawer-top">
+      <span id="drawer-code" class="drawer-code"></span>
+      <button type="button" id="drawer-close" class="drawer-close-btn" aria-label="Cerrar detalle de servicio">Cerrar</button>
+    </div>
+    <div class="drawer-scroll">
+      <figure class="drawer-figure">
+        <img id="drawer-img" src="" alt="">
+        <figcaption id="drawer-caption"></figcaption>
+      </figure>
+      <h3 id="drawer-title"></h3>
+      <p id="drawer-quote" class="drawer-quote"></p>
+      <p id="drawer-desc" style="margin:0;color:var(--cz-inv-secondary);"></p>
+      <ul id="drawer-list" class="drawer-list"></ul>
+      <div id="drawer-filter" class="drawer-filter-box" hidden></div>
+    </div>
+    <div class="drawer-bottom">
+      <button type="button" id="drawer-action-btn" class="btn btn-light" style="width:100%;"></button>
+    </div>
+  </aside>
+
+  <!-- Quick Contact / WhatsApp Builder Modal -->
+  <div id="contact-modal" class="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-modal-title">
+    <div class="drawer-top">
+      <span class="drawer-code">CONTACTO DIRECTO · WHATSAPP</span>
+      <button type="button" id="modal-close" class="drawer-close-btn" aria-label="Cerrar ventana de contacto">Cerrar</button>
+    </div>
+    <div class="modal-body">
+      <h3 id="contact-modal-title" style="margin:0;font-family:var(--cz-font-display);font-size:2rem;font-weight:400;">Prepara tu consulta</h3>
+
+      <div>
+        <label class="field-label" for="contact-topic">Motivo de contacto</label>
+        <select id="contact-topic" class="field-control">
+          <option value="afinacion">Servicio 01 — Afinacion de Precision (A = 440 Hz)</option>
+          <option value="regulacion">Servicio 02 — Regulacion y Reparacion Mecanica</option>
+          <option value="precompra">Servicio 03 — Inspeccion Pre-Compra (Dictamen)</option>
+          <option value="refacciones">Servicio 04 — Refacciones y Dampp-Chaser</option>
+          <option value="digital">Servicio 05 — Mantenimiento de Piano Digital</option>
+          <option value="institucional">Plan Institucional (Escuelas / Auditorios / Facturacion)</option>
+          <option value="clase-estudio">Clases en Estudio (Clase muestra gratis 30 min)</option>
+          <option value="clase-online">Clases en Linea (Multicamara MXN / USD)</option>
+          <option value="clase-domicilio">Clases a Domicilio (Consultar cobertura CDMX)</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="field-label" for="contact-details">Detalles opcionales (marca, modelo, alcaldia o nivel)</label>
+        <input id="contact-details" class="field-control" type="text" placeholder="Ej. Yamaha U1 en Benito Juarez / Iniciacion adulto">
+      </div>
+
+      <div>
+        <span class="field-label">Mensaje prellenado listo para WhatsApp</span>
+        <div id="wa-preview-box" class="wa-preview-box"></div>
+      </div>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" id="copy-wa-btn" class="btn btn-light" style="flex:1;">Copiar mensaje</button>
+        <a id="open-wa-link" class="btn btn-outline-light" href="#" target="_blank" rel="noopener noreferrer" style="flex:1;">Abrir WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Vendor Libraries (Zero CDN latency) -->
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

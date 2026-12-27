@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-label="Cadenza Pianos MX — Concepto C Arpa 440">
+  <!-- Isotipo: Curva de caja de piano de cola en planta + cuerdas tensadas -->
+  <g fill="none">
+    <path d="M56 17 C48 13, 35 12, 26 18 C17 24, 15 38, 22 48 C29 57, 45 58, 56 52" stroke="#08080A" stroke-width="2.6" stroke-linecap="square"/>
+    <line x1="25" y1="51" x2="54" y2="22" stroke="#08080A" stroke-width="1.2"/>
+    <line x1="31" y1="54" x2="57" y2="28" stroke="#7D5E26" stroke-width="1.5"/>
+    <line x1="38" y1="55" x2="59" y2="34" stroke="#08080A" stroke-width="1.2"/>
+  </g>
+  <text x="76" y="40" font-family="'Cormorant Garamond', Georgia, serif" font-size="33" font-weight="400" letter-spacing="5.5" fill="#08080A">CADENZA</text>
+  <text x="78" y="56" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="9" font-weight="500" letter-spacing="5.2" fill="#63615C">PIANOS  MX</text>
+</svg>
